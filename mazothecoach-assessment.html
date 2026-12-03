@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Aplica para entrenar conmigo | Mazothecoach</title>
-<meta name="description" content="Llena el assessment inicial para entrenar con Mazothecoach. Reviso cada aplicación personalmente y te contacto en menos de 48 horas. Sin costo.">
+<meta name="description" content="Llena el assessment inicial para entrenar con Mazothecoach. Reviso cada aplicación personalmente y te contacto lo más pronto posible. Sin costo.">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="canonical" href="https://mazothecoach.github.io/mazothecoach/mazothecoach-assessment.html">
 <link rel="icon" href="favicon.ico" sizes="any">
@@ -15,7 +15,7 @@
 <meta property="og:site_name" content="Mazothecoach">
 <meta property="og:locale" content="es_MX">
 <meta property="og:title" content="Aplica para entrenar con Mazothecoach">
-<meta property="og:description" content="Llena el assessment inicial para entrenar con Mazothecoach. Reviso cada aplicación personalmente y te contacto en menos de 48 horas. Sin costo.">
+<meta property="og:description" content="Llena el assessment inicial para entrenar con Mazothecoach. Reviso cada aplicación personalmente y te contacto lo más pronto posible. Sin costo.">
 <meta property="og:url" content="https://mazothecoach.github.io/mazothecoach/mazothecoach-assessment.html">
 <meta property="og:image" content="https://mazothecoach.github.io/mazothecoach/assets/og-image.jpg">
 <meta property="og:image:width" content="1200">
@@ -23,7 +23,7 @@
 <meta property="og:image:alt" content="Mazothecoach, entrenador personal en Lomas de Angelópolis">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Aplica para entrenar con Mazothecoach">
-<meta name="twitter:description" content="Llena el assessment inicial para entrenar con Mazothecoach. Reviso cada aplicación personalmente y te contacto en menos de 48 horas. Sin costo.">
+<meta name="twitter:description" content="Llena el assessment inicial para entrenar con Mazothecoach. Reviso cada aplicación personalmente y te contacto lo más pronto posible. Sin costo.">
 <meta name="twitter:image" content="https://mazothecoach.github.io/mazothecoach/assets/og-image.jpg">
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300&family=Space+Grotesk:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -793,8 +793,38 @@
 
 
     <div class="field-group">
-      <label class="field-label">¿Tienes algún músculo que sientes que no responde aunque lo trabajes?</label>
-      <textarea id="musculoBatalla" placeholder="Describe qué has intentado y por qué sientes que no avanza..." style="min-height:80px"></textarea>
+      <label class="field-label">¿Qué zona del cuerpo sientes que no responde aunque la trabajes?</label>
+      <div class="choice-grid cols-2">
+        <div class="choice-card">
+          <input type="checkbox" name="zona" id="zona1" value="Glúteo" onchange="limitZonas(this)" />
+          <label for="zona1"><div class="choice-check"></div><div class="choice-text"><strong>Glúteo</strong></div></label>
+        </div>
+        <div class="choice-card">
+          <input type="checkbox" name="zona" id="zona2" value="Espalda" onchange="limitZonas(this)" />
+          <label for="zona2"><div class="choice-check"></div><div class="choice-text"><strong>Espalda</strong></div></label>
+        </div>
+        <div class="choice-card">
+          <input type="checkbox" name="zona" id="zona3" value="Brazos" onchange="limitZonas(this)" />
+          <label for="zona3"><div class="choice-check"></div><div class="choice-text"><strong>Brazos</strong><span>Bíceps y tríceps</span></div></label>
+        </div>
+        <div class="choice-card">
+          <input type="checkbox" name="zona" id="zona4" value="Piernas" onchange="limitZonas(this)" />
+          <label for="zona4"><div class="choice-check"></div><div class="choice-text"><strong>Piernas</strong><span>Cuádriceps, femoral y pantorrilla</span></div></label>
+        </div>
+        <div class="choice-card">
+          <input type="checkbox" name="zona" id="zona5" value="Pecho y hombro" onchange="limitZonas(this)" />
+          <label for="zona5"><div class="choice-check"></div><div class="choice-text"><strong>Pecho y hombro</strong></div></label>
+        </div>
+        <div class="choice-card">
+          <input type="checkbox" name="zona" id="zona6" value="Abdomen" onchange="limitZonas(this)" />
+          <label for="zona6"><div class="choice-check"></div><div class="choice-text"><strong>Abdomen</strong></div></label>
+        </div>
+        <div class="choice-card">
+          <input type="checkbox" name="zona" id="zona0" value="Ninguna / no sé" onchange="limitZonas(this)" />
+          <label for="zona0"><div class="choice-check"></div><div class="choice-text"><strong>Ninguna / no sé</strong></div></label>
+        </div>
+      </div>
+      <p class="field-note" id="zonaNote">Elige hasta 2.</p>
     </div>
 
     <div class="nav-row">
@@ -998,6 +1028,34 @@
       <p class="field-note">*Solo en Puebla · <em>Descuento especial para residentes High Towers Elite</em></p>
     </div>
 
+    <!-- INVERSIÓN MENSUAL -->
+    <div class="field-group">
+      <label class="field-label">¿Cuánto estás dispuesto/a a invertir cada mes para lograr tu objetivo? <span class="field-required">*</span></label>
+      <div class="choice-grid cols-2">
+        <div class="choice-card">
+          <input type="radio" name="inversion" id="inv1" value="Menos de $1,500" />
+          <label for="inv1"><div class="choice-dot"></div><div class="choice-text"><strong>Menos de $1,500</strong></div></label>
+        </div>
+        <div class="choice-card">
+          <input type="radio" name="inversion" id="inv2" value="$1,500 - $2,500" />
+          <label for="inv2"><div class="choice-dot"></div><div class="choice-text"><strong>$1,500 - $2,500</strong></div></label>
+        </div>
+        <div class="choice-card">
+          <input type="radio" name="inversion" id="inv3" value="$2,500 - $5,000" />
+          <label for="inv3"><div class="choice-dot"></div><div class="choice-text"><strong>$2,500 - $5,000</strong></div></label>
+        </div>
+        <div class="choice-card">
+          <input type="radio" name="inversion" id="inv4" value="Más de $5,000" />
+          <label for="inv4"><div class="choice-dot"></div><div class="choice-text"><strong>Más de $5,000</strong></div></label>
+        </div>
+        <div class="choice-card">
+          <input type="radio" name="inversion" id="inv5" value="Lo necesario" />
+          <label for="inv5"><div class="choice-dot"></div><div class="choice-text"><strong>Lo necesario</strong></div></label>
+        </div>
+      </div>
+      <p class="field-note">Es para recomendarte el plan correcto, no para cobrarte de más.</p>
+    </div>
+
     <!-- NUTRICIÓN -->
     <div class="field-group">
       <label class="field-label">¿Cómo llevas tu nutrición? <span class="field-required">*</span></label>
@@ -1109,8 +1167,9 @@
       const filosofia = document.querySelectorAll('input[name="filosofia"]:checked');
       const puebla = document.querySelector('input[name="puebla"]:checked');
       const servicio = document.querySelector('input[name="servicio"]:checked');
+      const inversion = document.querySelector('input[name="inversion"]:checked');
       const nutricion = document.querySelector('input[name="nutricion"]:checked');
-      if (!busca || !registro || filosofia.length === 0 || !puebla || !servicio || !nutricion) {
+      if (!busca || !registro || filosofia.length === 0 || !puebla || !servicio || !inversion || !nutricion) {
         alert('Completa los campos requeridos — este bloque es el más importante.');
         return false;
       }
@@ -1128,6 +1187,23 @@
 
   function prevStep(n) {
     if (n > 1) showStep(n - 1);
+  }
+
+  // Zonas que no responden: máximo 2, y "Ninguna / no sé" excluye a las demás.
+  function limitZonas(cb) {
+    const note = document.getElementById('zonaNote');
+    const all = [...document.querySelectorAll('input[name="zona"]')];
+    const ninguna = document.getElementById('zona0');
+    note.textContent = 'Elige hasta 2.';
+    if (cb === ninguna && cb.checked) {
+      all.forEach(c => { if (c !== ninguna) c.checked = false; });
+      return;
+    }
+    if (cb.checked) ninguna.checked = false;
+    if (all.filter(c => c.checked && c !== ninguna).length > 2) {
+      cb.checked = false;
+      note.textContent = 'Máximo 2. Quita una para elegir otra.';
+    }
   }
 
   function toggleOtroFilosofia(cb) {
@@ -1169,7 +1245,7 @@
         formData.movimientoMolesto = document.getElementById('movimientoMolesto').value.trim();
       }
       formData.diasGym = document.querySelector('input[name="dias"]:checked')?.value;
-      formData.musculoBatalla = document.getElementById('musculoBatalla').value.trim();
+      formData.musculoBatalla = [...document.querySelectorAll('input[name="zona"]:checked')].map(c => c.value).join(', ');
     }
     if (n === 3) {
       formData.objetivo = document.querySelector('input[name="objetivo"]:checked')?.value;
@@ -1187,6 +1263,7 @@
       formData.extra = document.getElementById('extra').value.trim();
       formData.puebla = document.querySelector('input[name="puebla"]:checked')?.value;
       formData.servicio = document.querySelector('input[name="servicio"]:checked')?.value;
+      formData.inversion = document.querySelector('input[name="inversion"]:checked')?.value;
       formData.nutricion = document.querySelector('input[name="nutricion"]:checked')?.value;
       formData.timestamp = new Date().toISOString();
     }

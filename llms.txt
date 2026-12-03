@@ -101,7 +101,7 @@ cierra procesos.
 ## Enlaces
 
 - [Sitio web](https://mazothecoach.github.io/mazothecoach/): servicios, casos y contacto.
-- [Formulario de aplicación](https://mazothecoach.github.io/mazothecoach/mazothecoach-assessment.html): evaluación inicial sin costo, respuesta en menos de 48 horas.
+- [Formulario de aplicación](https://mazothecoach.github.io/mazothecoach/mazothecoach-assessment.html): evaluación inicial sin costo. Revisa cada aplicación personalmente y contacta a quien encaje con su forma de trabajar.
 - [Calculadora de calorías y macros](https://mazothecoach.github.io/mazothecoach/calculadora.html): herramienta gratuita.
 - [Perfil en Google Maps](https://maps.google.com/?cid=4320063433089566970): ubicación, horarios y reseñas.
 - [Instagram @mazobastidas_](https://instagram.com/mazobastidas_): contenido de técnica y proceso.
